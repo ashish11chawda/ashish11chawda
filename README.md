@@ -96,7 +96,7 @@
 | 🐙 [**GitHub Campus Expert**](https://githubcampus.expert/ashish11chawda) | GitHub | 2021 – 2024 |
 | 🪟 [**Microsoft Learn Student Ambassador**](https://studentambassadors.microsoft.com/en-US/profile/45941) | Microsoft | 2021 – 2022 |
 | ☁️ **Google Cloud Ready Facilitator** | Google | 2021 |
-| 🏁 **Co-organizer** | [Bhilai Hacks](https://bhilaihacks.co), a 24-hour online hackathon | 2021 |
+| 🏁 **Co-organizer** | Bhilai Hacks, a 24-hour online hackathon | 2021 |
 | 🎄 **Organizer** | Holiday Hacks SSTC | 2022 |
 
 **Events I've helped run:** GitHub Field Day India 2021 · GitHub Field Day Delhi 2022 · Bhilai Hacks · Holiday Hacks · API Hacks 2.0 · Bugtrons 2.0
