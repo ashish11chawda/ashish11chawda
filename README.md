@@ -86,7 +86,7 @@
 |---|---|---|
 | [**Kundli**](https://github.com/ashish11chawda/kundli) | Vedic astrology charts explained in plain language, computed from NASA JPL planetary data | Next.js · FastAPI · Skyfield |
 | **Retail Platform** | Multi-tenant commerce API where Postgres row-level security enforces tenant isolation, inventory can't oversell, and checkout is idempotent | NestJS · Next.js · PostgreSQL · Redis · Stripe |
-| [**Litform**](https://github.com/Team-Technophile/litform) | My 2022 college major project, rebuilt as a gamified survey platform with one question at a time, plus points, streaks and badges | Next.js · Prisma · PostgreSQL |
+| [**Litform**](https://github.com/Team-Technophile/litform) | Rebuilding my 2022 college major project as a gamified survey platform; accounts and database done, form builder in progress | Next.js · Prisma · PostgreSQL |
 | **Harshie's Bakehouse** | Full-stack bakery site with a public menu, an admin panel and a staff dashboard | Next.js · Supabase · TanStack Query |
 
 ### 🌍 Community
